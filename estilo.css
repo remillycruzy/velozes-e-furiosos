@@ -1,0 +1,297 @@
+:root {
+  --fundo-pagina: #071733;
+  --fundo-secao-clara: #e6f0ff;
+  --fundo-cartao: #0d2347;
+  --fundo-selo: #0066ff;
+  --texto-claro: #f8fafc;
+  --texto-suave: #bfdbfe;
+  --texto-escuro: #071733;
+  --texto-escuro-suave: #1e3a8a;
+  --azul-forte: #0066ff;
+  --azul-vibrante: #2563eb;
+  --azul-neon: #38bdf8;
+  --borda-azul: #1d4ed8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--fundo-pagina);
+  color: var(--texto-claro);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Cabeçalho forte */
+header {
+  background-color: #040d1f;
+  border-bottom: 3px solid var(--azul-forte);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+  gap: 16px;
+}
+
+.marca {
+  font-weight: 900;
+  font-size: 1.15rem;
+  color: #ffffff;
+  letter-spacing: 0.03em;
+}
+
+.marca span {
+  color: var(--azul-neon);
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  font-weight: 700;
+}
+
+.menu a:hover {
+  color: var(--azul-neon);
+}
+
+/* Título da secção */
+.cabecalho-secao {
+  text-align: center;
+  padding: 50px 0 32px;
+}
+
+.cabecalho-secao h1 {
+  font-size: clamp(2.1rem, 5vw, 3.1rem);
+  font-weight: 900;
+  margin-bottom: 8px;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+
+.cabecalho-secao p {
+  color: var(--texto-suave);
+  font-size: 1rem;
+}
+
+/* Grelha de cartões */
+.grelha-cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+  padding-bottom: 56px;
+}
+
+.cartao {
+  background-color: var(--fundo-cartao);
+  border: 2px solid var(--borda-azul);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.cartao:hover {
+  transform: translateY(-5px);
+  border-color: var(--azul-neon);
+  box-shadow: 0 16px 34px rgba(0, 102, 255, 0.35);
+}
+
+.topo-midia {
+  position: relative;
+  height: 195px;
+  background-color: #091d3d;
+  border-bottom: 3px solid var(--azul-forte);
+  overflow: hidden;
+}
+
+.foto-carro {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Medalhão do personagem */
+.medalhao-personagem {
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(4, 13, 31, 0.9);
+  border: 2px solid var(--azul-neon);
+  padding: 5px 12px 5px 6px;
+  border-radius: 999px;
+}
+
+.medalhao-personagem img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #ffffff;
+  background-color: var(--azul-forte);
+}
+
+.medalhao-personagem span {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.conteudo-cartao {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.selo {
+  align-self: flex-start;
+  background-color: var(--fundo-selo);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.conteudo-cartao h2 {
+  font-size: 1.22rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.conteudo-cartao p {
+  font-size: 0.92rem;
+  color: var(--texto-suave);
+  margin-bottom: 18px;
+  flex: 1;
+}
+
+.rodape-cartao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(56, 189, 248, 0.25);
+  padding-top: 14px;
+}
+
+.destaque-azul {
+  font-weight: 900;
+  color: var(--azul-neon);
+  font-size: 0.95rem;
+}
+
+.estrelas {
+  color: #60a5fa;
+  font-size: 0.92rem;
+  letter-spacing: 1px;
+  font-weight: 800;
+}
+
+/* Secção Nossa História */
+.secao-historia {
+  background-color: var(--fundo-secao-clara);
+  color: var(--texto-escuro);
+  border-top: 4px solid var(--azul-forte);
+  padding: 56px 0;
+}
+
+.caixa-historia {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  align-items: center;
+}
+
+.foto-historia {
+  height: 230px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 3px solid var(--azul-vibrante);
+  background-color: var(--azul-forte);
+}
+
+.foto-historia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.rotulo-pequeno {
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--azul-vibrante);
+  margin-bottom: 8px;
+}
+
+.texto-historia h2 {
+  font-size: clamp(1.65rem, 3.2vw, 2.2rem);
+  line-height: 1.18;
+  margin-bottom: 14px;
+  color: var(--texto-escuro);
+  font-weight: 900;
+}
+
+.texto-historia p {
+  color: var(--texto-escuro-suave);
+  font-size: 0.98rem;
+  font-weight: 500;
+}
+
+/* Rodapé */
+footer {
+  background-color: #040d1f;
+  border-top: 2px solid var(--borda-azul);
+  text-align: center;
+  padding: 28px 20px;
+  font-size: 0.88rem;
+  color: var(--texto-suave);
+}
+
+@media (max-width: 600px) {
+  .menu {
+    gap: 14px;
+    font-size: 0.85rem;
+  }
+}
